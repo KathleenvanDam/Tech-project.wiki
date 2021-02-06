@@ -12,3 +12,18 @@ Mijn concept is een app waarbij je studiegenoten kan vinden om je te helpen bij 
 
 - Wanneer ik zelf een match vind, wil ik deze kunnen liken, zodat ik deze persoon later terug kan vinden.
 
+### Gekozen Job Story
+- Wanneer ik hulp nodig heb tijdens het studeren, wil ik mensen kunnen filteren op hun studie en skills, zodat ik een relevante match kan vinden voor mijn situatie.  
+
+## Requirements list
+- Filterfunctie
+- Soort studie
+- Skills
+- Jaarlaag
+- Online of offline studeren 
+- Voor huiswerk, tentamen of studiesessie 
+
+## Wireframes
+
+
+
