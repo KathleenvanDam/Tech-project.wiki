@@ -1,3 +1,5 @@
+# Week 1 
+
 ## Concept 
 Mijn concept is een app waarbij je studiegenoten kan vinden om je te helpen bij bepaalde onderwerpen. Op basis van de studie en skills kun je een andere student vinden die je kan helpen bij het maken van huiswerk, leren voor een toets of voor de gezelschap. 
 
