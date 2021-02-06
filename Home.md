@@ -1,3 +1,3 @@
-# Inhoud
+Welkom op mijn wiki :)
 
 
