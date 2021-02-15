@@ -1,7 +1,5 @@
-## Project Tech
+## Concept
 [Concept](https://github.com/KathleenvanDam/Tech-project/wiki/Project-Tech----Concept)
 
-## Back-end
-
-## Front-end
+## Research
 [Progressive Enhancement](https://github.com/KathleenvanDam/Tech-project/wiki/Front-End----Progressive-Enhancement)
