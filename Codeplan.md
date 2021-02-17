@@ -1,7 +1,7 @@
 ## HTML
 Hierbij is alleen nog de HTML uitgewerkt van de filter pagina en welke elementen deze zal bevatten. 
-
-`van de leeftijdsseider maak ik misschien gewoon een tekstvak.`
+Van de leeftijdsslider maak ik misschien gewoon een tekstvak.
+[[wiki-images/html.png]]
 
 ## CSS
 
