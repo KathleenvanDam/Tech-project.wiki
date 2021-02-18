@@ -5,3 +5,6 @@
 
 ## Research
 [Progressive Enhancement](https://github.com/KathleenvanDam/Tech-project/wiki/Front-End----Progressive-Enhancement)
+
+## Findings
+[Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
