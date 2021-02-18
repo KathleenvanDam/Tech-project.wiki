@@ -1,0 +1,1 @@
+De conclusie is dat we allemaal nog niet zo heel ver waren. Wel heeft iemand anders dezelfde feature als dat ik heb, dus was het fijn om te zien wat hiermee gedaan was. Zelf was ik nog niet zo ver met de feature en kan ik dat voorbeeld mooi gebruiken om verder te komen en het gebruiken als een soort guideline. 
