@@ -5,6 +5,7 @@
 
 ## Research
 [Progressive Enhancement](https://github.com/KathleenvanDam/Tech-project/wiki/Front-End----Progressive-Enhancement)
+[Template Engines](https://github.com/KathleenvanDam/Tech-project/wiki/Template-Engines)
 
 ## Findings
 [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
