@@ -22,7 +22,7 @@ You start off with clean HTML, simplistic CSS and no JavaScript.
 - Made for different situations. People are not just clustered to their homes. These days a lot of people are on their way which results in not so steady internet connections. It's important to make sure a websites keeps working even though the connection is lost. 
 - Out of use but still useful. The user should be able to always reach the goal even though the tech might fail. 
 
-## Recources
+## Resources
 
 [MDN](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
 
