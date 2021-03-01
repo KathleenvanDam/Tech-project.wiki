@@ -7,11 +7,11 @@ Ik heb zelf het Dark+ thema aan van VS code. Ik werk hier al een tijdje mee en v
 Zelf heb ik geen font geïnstalleerd voor m'n text editor of terminal. Waar het nu op staat vind ik prima werken. Wel is het fijn dat het mogelijk is om fonts aan te passen om de leesbaarheid te verbeteren. 
 
 
-##Text Editor Settings
+## Text Editor Settings
 
 Hier kun je alles vinden wat je mogelijk kan aanpassen in je text-editor. Zoeken naar de juiste settings gaat heel makkelijk en er zijn een heleboel dingen die aangepast kunnen worden. Zelf laat ik alles braaf staan zoals het nu staat want er hoeft voor mij niks te veranderen. 
 
-##Text Editor Extensions
+## Text Editor Extensions
 
 Ik had de Emmet extension al om shortcuts voor mezelf te creëren wanneer ik code schrijf. Hierdoor gaat alles een stuk sneller, al ken ik veel afkortingen nog niet. Verder heb ik net even rondgekeken op de marketplace en zag ik een todo highlighter. Ideaal voor mij sinds ik veel vergeet en nu kan highlighten waar ik nog naar moet kijken. 
 
