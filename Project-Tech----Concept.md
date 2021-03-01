@@ -27,5 +27,6 @@ Mijn concept is een app waarbij je studiegenoten kan vinden om je te helpen bij 
 
 ## Wireframes
 
-
+![alt text](https://github.com/KathleenvanDam/Tech-project/blob/main/wiki-images/html.png)
+![alt text](https://github.com/KathleenvanDam/Tech-project/blob/main/wiki-images/css.png)
 
