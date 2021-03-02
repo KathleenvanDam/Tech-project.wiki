@@ -10,3 +10,6 @@ Linters worden gebruikt om errors te vinden, formatters om de styling te fixen.
 **ESLint** helpt met het snel vinden van errors en is gedesigned om zelf regels te kunnen maken. Om ESLint te kunnen gebruiken moet er een config file aangemaakt worden waarin de regels komen te staan. 
 
 **StandardJS** kun je direct runnen met een CLI. Hierdoor hoef je geen config file aan te maken, kun je automatisch code formatteren met --fix en alles wat inconsistent is zal aangepast worden. En hij ziet errors vroeger waardoor je niet alles hoeft te reviewen. 
+
+### Resources
+[Difference between Linters and Formatters](https://taiyr.me/what-is-the-difference-between-code-linters-and-formatters)
