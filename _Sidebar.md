@@ -6,6 +6,7 @@
 - [Progressive Enhancement](https://github.com/KathleenvanDam/Tech-project/wiki/Front-End----Progressive-Enhancement)
 - [Development Tooling](https://github.com/KathleenvanDam/Tech-project/wiki/Development-tooling)
 - [Template Engines](https://github.com/KathleenvanDam/Tech-project/wiki/Template-Engines)
+- [Formatters & Linters](https://github.com/KathleenvanDam/Tech-project/wiki/Formatters-&-Linters)
 
 ## Findings
 - [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
