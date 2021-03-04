@@ -8,6 +8,9 @@
 - [Formatters & Linters](https://github.com/KathleenvanDam/Tech-project/wiki/Formatters-&-Linters)
 
 ## Front-End
-- [Scope](https://github.com/KathleenvanDam/Tech-project/wiki/Scope)
-- [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
 - [Codeplan](https://github.com/KathleenvanDam/Tech-project/wiki/Codeplan)
+- [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
+- [Context](https://github.com/KathleenvanDam/Tech-project/wiki/Context)
+- [Scope](https://github.com/KathleenvanDam/Tech-project/wiki/Scope)
+
+
