@@ -1,5 +1,3 @@
-## Scope
-
 In Javascript zijn er twee soorten scopes:
 
 - Local scope
