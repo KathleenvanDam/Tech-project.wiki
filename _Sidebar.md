@@ -8,8 +8,6 @@
 - [Template Engines](https://github.com/KathleenvanDam/Tech-project/wiki/Template-Engines)
 - [Formatters & Linters](https://github.com/KathleenvanDam/Tech-project/wiki/Formatters-&-Linters)
 
-## Findings
-- [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
-
 ## Front-End
-- [Scope]()
+- [Scope](https://github.com/KathleenvanDam/Tech-project/wiki/Scope)
+- [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
