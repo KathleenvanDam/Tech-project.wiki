@@ -35,5 +35,6 @@ You have just won {{value}} dollars!
 
 ## Resources
 - [About template engines](https://expressjs.com/en/guide/using-template-engines.html)
+- [Pug](https://www.npmjs.com/package/pug)
 - [EJS](https://ejs.co)
 - [Mustache](https://www.npmjs.com/package/mustache)
