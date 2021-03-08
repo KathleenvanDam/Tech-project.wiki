@@ -1,6 +1,7 @@
 ## Concept
 - [Concept](https://github.com/KathleenvanDam/Tech-project/wiki/Project-Tech----Concept)
 - [Job Stories](https://github.com/KathleenvanDam/Tech-project/wiki/Job-stories)
+- [Process](https://github.com/KathleenvanDam/Tech-project/wiki/Process)
 
 ## Research
 - [Progressive Enhancement](https://github.com/KathleenvanDam/Tech-project/wiki/Front-End----Progressive-Enhancement)
