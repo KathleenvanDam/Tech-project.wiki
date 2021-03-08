@@ -16,6 +16,6 @@ De gebruiker kan de studenten filteren op verschillende gebieden:
 
 ## Wireframes
 
-![alt text](https://github.com/KathleenvanDam/Tech-project/blob/main/wiki-images/html.png)
-![alt text](https://github.com/KathleenvanDam/Tech-project/blob/main/wiki-images/css.png)
+![alt text](https://github.com/KathleenvanDam/Tech-project/blob/main/wiki-images/Wireframe1.svg)
+![alt text](https://github.com/KathleenvanDam/Tech-project/blob/main/wiki-images/Wireframe2.svg)
 
