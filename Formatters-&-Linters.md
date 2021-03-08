@@ -19,7 +19,8 @@ Er zijn een aantal verschillende soorten linters:
 ### ESLint 
 Helpt met het snel vinden van errors en is gedesigned om zelf regels te kunnen maken. Om ESLint te kunnen gebruiken moet er een config file aangemaakt worden waarin de regels komen te staan. Ook is het mogelijk om plugins toe te voegen. ESLint kun je dus helemaal gebruiken naar je eigen smaak. Dit kan natuurlijk ook wat overweldigend zijn voor sommige om mee te beginnen. 
 
-### StandardJS kun je direct runnen met een CLI. Hierdoor hoef je geen config file aan te maken, kun je automatisch code formatteren met --fix en alles wat inconsistent is zal aangepast worden. En hij ziet errors vroeger waardoor je niet alles hoeft te reviewen. StandardJS is een style guide die gebouwd is bovenop ESLint. 
+### StandardJS 
+Kun je direct runnen met een CLI. Hierdoor hoef je geen config file aan te maken, kun je automatisch code formatteren met --fix en alles wat inconsistent is zal aangepast worden. En hij ziet errors vroeger waardoor je niet alles hoeft te reviewen. StandardJS is een style guide die gebouwd is bovenop ESLint. 
 
 ### JSLint
 JSLint checkt op syntax. De linter scant hierbij de source code op zoek naar problemen en wanneer hij deze vindt geeft hij een message terug en op welke lijn deze error zich ongeveer bevindt. Verder zoekt hij ook naar styling issues en structuur problemen binnen de code. Met JSLint is het alleen niet mogelijk om zelf aanpassingen te maken en regels toe te voegen. 
