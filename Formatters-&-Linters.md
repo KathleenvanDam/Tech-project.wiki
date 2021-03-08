@@ -3,7 +3,8 @@ Linters en formatters helpen bij het opschonen van code zodat de code er consist
 Linters worden gebruikt om errors te vinden, formatters om de styling te fixen. 
 
 ## Formatters
-**Prettier** haalt de code uit elkaar en her-print deze weer volgens bepaalde vooropgezette regels. Voor prettier gaat het er alleen om hoe de code er uit ziet en of deze mooi gestyled is. Met Prettier is het mogelijk om zelf regels op te stellen. Door regels op te stellen weet Prettier wat je voorkeuren zijn en waar het op moet letten. Om de regels op te stellen moet je wel eerst een config file aanmaken. 
+### Prettier
+Haalt de code uit elkaar en her-print deze weer volgens bepaalde vooropgezette regels. Voor prettier gaat het er alleen om hoe de code er uit ziet en of deze mooi gestyled is. Met Prettier is het mogelijk om zelf regels op te stellen. Door regels op te stellen weet Prettier wat je voorkeuren zijn en waar het op moet letten. Om de regels op te stellen moet je wel eerst een config file aanmaken. 
 
 
 ## Over Linters
