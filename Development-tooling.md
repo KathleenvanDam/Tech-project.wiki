@@ -18,6 +18,6 @@ Ik had de Emmet extension al om shortcuts voor mezelf te creëren wanneer ik cod
 ***
 
 **Bronnen**
-[VSC Themes](https://code.visualstudio.com/docs/getstarted/themes)
-[VSC Settings](https://code.visualstudio.com/docs/getstarted/settings)
-[Highlight extension](https://marketplace.visualstudio.com/items?itemName=jgclark.vscode-todo-highlight)
+- [VSC Themes](https://code.visualstudio.com/docs/getstarted/themes)
+- [VSC Settings](https://code.visualstudio.com/docs/getstarted/settings)
+- [Highlight extension](https://marketplace.visualstudio.com/items?itemName=jgclark.vscode-todo-highlight)
