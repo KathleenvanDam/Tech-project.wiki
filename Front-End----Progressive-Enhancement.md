@@ -24,8 +24,8 @@ You start off with clean HTML, simplistic CSS and no JavaScript.
 
 ## Resources
 
-[MDN](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+MND Contributers. (2020, 15 september). Progressive Enhancement. Geraadpleegd van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
-[FreeCodeCamp](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+Free Code Camp. (2018, 26 November). What is Progressive Enhancement, and why it matters. Geraadpleegd van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 
-[Fronteers](https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement)
+S. Veroude. (2015, 18 mei). Ontwikkelen met progressive enhancement. Geraadpleegd van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
