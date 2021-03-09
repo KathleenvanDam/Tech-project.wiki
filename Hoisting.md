@@ -59,7 +59,7 @@ var hoist = 'the variable has been hoisted.' // Alleen var hoist wordt nu gepakt
 
 Om te voorkomen dat je errors en bugs krijgt is het belangrijk om de variabelen aan het begin van de scope de declareren. Ook is het handig om meteen de variabelen te initialiseren om een `undefined` te voorkomen. (sidenote: snap nu pas waarom dit ons zo is aangeleerd). 
 
-## Function declerations
+## Function declarations
 Het is mogelijk om een functie aan te roepen voordat je deze gedeclareerd hebt. Dit werkt alleen niet met function expressions:
 ```Javascript
 expression();
