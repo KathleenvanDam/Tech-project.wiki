@@ -53,4 +53,4 @@ When you're creating a branche in your project, you're creating an environment w
 It's therefore extremely important your new branch is created off of main when working on a feature or a fix. The branches name should be descriptive so that others can see what you are working on.
 
 ## Resources 
-[Pro Git Online Book](https://git-scm.com/book/en/v2)
+S. Chacon & B. Straub. (2014). Pro Git Book. Geraadpleegd van https://git-scm.com/book/en/v2
