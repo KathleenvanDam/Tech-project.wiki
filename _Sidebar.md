@@ -15,5 +15,6 @@
 - [Front-end First Progress Session](https://github.com/KathleenvanDam/Tech-project/wiki/Front-end:-First-Progress-Session)
 - [Context](https://github.com/KathleenvanDam/Tech-project/wiki/Context)
 - [Scope](https://github.com/KathleenvanDam/Tech-project/wiki/Scope)
+- [Hoisting](https://github.com/KathleenvanDam/Tech-project/wiki/Hoisting)
 
 
