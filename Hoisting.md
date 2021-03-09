@@ -71,6 +71,6 @@ console.log('Will this work?');
 Dit komt omdat de var wel gehoist wordt maar de function niet. De expression wordt gezien als een variabele en niet als een functie. 
 
 ## Resources
-[Javascript Hoisting // w3schools.com](https://www.w3schools.com/js/js_hoisting.asp)
-[Understanding Hoisting // DigitalOcean](https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript)
+- [Javascript Hoisting // w3schools.com](https://www.w3schools.com/js/js_hoisting.asp)
+- [Understanding Hoisting // DigitalOcean](https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript)
 
