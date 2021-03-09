@@ -35,9 +35,9 @@ Als ik moest kiezen voor een linter die prima was geweest voor een beginner, zou
 
 
 ### Resources
-[Difference between Linters and Formatters](https://taiyr.me/what-is-the-difference-between-code-linters-and-formatters)
-[Linters explained](https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/)
-[Top 5 JS Linting Tools](https://www.codeguru.com/tools/the-top-five-javascript-linting-tools.html)
-[JS Linters](https://gomakethings.com/javascript-linters/)
+T. Begeyev. (2020, 25 april). What is the difference between Code Linters and Formatters. Geraadpleegd van https://taiyr.me/what-is-the-difference-between-code-linters-and-formatters)
+Testim. (2020, 23 september). What is a Linter? Here's a Definition and Quick-Start Guide. Geraadpleegd van https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+T. Pal (2018, 19 maart) The Top Five JavaScript Linting Tools. Geraadpleegd van https://www.codeguru.com/tools/the-top-five-javascript-linting-tools.html
+Go Make Things. (2018, 28 september) Javascript Linters. Geraadpleegd van https://gomakethings.com/javascript-linters/
 
 
