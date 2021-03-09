@@ -37,8 +37,6 @@ Git has three main states that your files can reside in.
 2. **Staged:** you have marked a modified file in its current version to go into your next commit snapshot.
 3. **Committed:** the data is safely stored in your local database. 
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4b478381-2710-4ac1-98dc-a3a56fb2dc4b/Schermafbeelding_2021-02-03_om_19.51.17.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4b478381-2710-4ac1-98dc-a3a56fb2dc4b/Schermafbeelding_2021-02-03_om_19.51.17.png)
-
 These files are pulled out of the compressed database in the Git directory and placed on disk for you to use or modify. The staging area is a file, generally contained in your Git directory, that stores information about what will go into your next commit. The Git directory is where Git stores the metadata and object database for your project. This is the most important part of Git, and it is what is copied when you clone a repository from another computer. 
 
 If a particular version of a file is in the git directory, it's considered **committed.** If it has been modified and was added to the staging area, it is **staged.** And if it was changed since it was checked out but has not been staged, it is **modified**.
