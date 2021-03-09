@@ -33,4 +33,4 @@ Om de feature zo goed mogelijk in elkaar te zetten is het belangrijk om een requ
 - Voor huiswerk, tentamen of studiesessie: Hier geld dezelfde requirement als bij het online of offline gedeelte. 
 
 ## Resources 
-[About Job Stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27)
+A. Klement. (2013, 13 november). Replacing The User Story With The Job Story. Geraadpleegd van https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
