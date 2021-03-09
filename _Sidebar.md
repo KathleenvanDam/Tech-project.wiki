@@ -8,6 +8,7 @@
 - [Development Tooling](https://github.com/KathleenvanDam/Tech-project/wiki/Development-tooling)
 - [Template Engines](https://github.com/KathleenvanDam/Tech-project/wiki/Template-Engines)
 - [Formatters & Linters](https://github.com/KathleenvanDam/Tech-project/wiki/Formatters-&-Linters)
+- [Git](https://github.com/KathleenvanDam/Tech-project/wiki/Git)
 
 ## Front-End
 - [Codeplan](https://github.com/KathleenvanDam/Tech-project/wiki/Codeplan)
